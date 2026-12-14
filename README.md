@@ -24,8 +24,7 @@ pip install -r requirements.txt
    python scripts/generate_thesis_figures.py
    ```
 
-## Yazarlar ve Danışman
+## Yazarlar
 
-- **Emir Cemal KESEK** (`23180404004`)
-- **Eyüphan KILIÇASLAN** (`23180405010`)
-- **Danışman:** Doç. Dr. Güven TUNÇ (Gazi Üniversitesi, Teknoloji Fakültesi)
+- **Emir Cemal KESEK**
+- **Eyüphan KILIÇASLAN**
